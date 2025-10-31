@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    background-color: #151414;
+    color: white;
+    font-family: Roboto;
+}
+h1{
+    color: #4fc425;
+    text-align: center;
+    margin: 50px;
+    transition: 0.5s all linear;
+}
+h1:hover{
+    font-size: 50px;
+    color: #45852d;
+    letter-spacing: 3px;
+}
+.con{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 40px;
+    padding: 20px;
+}
+.item{
+    background-color:#262626;
+    width: 300px;
+    height: 300px;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 1s all;
+}
+.item:hover{
+    transform: scale(1.2)
+}
+.item img{
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+.item .dec{
+    background: linear-gradient(rgba(0, 0, 0, 0.6), #4fc425);
+    width: 296px;
+    border-radius: 12px;
+    height: 300px;
+    padding: 20px;
+    visibility: hidden;
+}
+.item:hover .dec{
+    visibility: visible;
+}
+.item3 .dec{
+    position: relative;
+    bottom: 100%;
+}
+.item4 .dec{
+    position: relative;
+    bottom: 100%;
+}
+.dec h3{
+    text-align: center;
+}
+.dec p{
+    margin-top: 50px;
+    line-height: 1.4;
+}
+.dec a{
+    background-color: white;
+    padding: 15px;
+    border-radius: 50%;
+    position: relative;
+    top: 26px;
+    left: 35%;
+}
